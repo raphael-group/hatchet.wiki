@@ -1,5 +1,3 @@
-## Developer Guidelines
-
 To contribute to HATCHet, we recommend the following steps:
 
 - Clone and check out the `develop` branch of HATCHet
