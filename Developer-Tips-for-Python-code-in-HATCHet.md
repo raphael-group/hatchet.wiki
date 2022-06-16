@@ -1,6 +1,6 @@
 `HATCHet` has evolved over time, and includes certain patterns that can aid with addition of new features (and refactoring/cleanup of existing HATCHet code). A non-exhaustive list of these recommendations would include:
 
-- Always try to add URLs/"magic constants" and any other tweakable knobs in the `hatchet.ini`, in an existing or new section. If a key is added in a section `[mysection]` as `mykey = 42`, it is then available to the entire `HATCHet` codebase as follows:
+- Always try to add URLs/"magic constants" and any other tweakable knobs in `hatchet.ini`, in an existing or new section. If a key is added in a section `[mysection]` as `mykey = 42`, it is then available to the entire `HATCHet` codebase as follows:
 
 ```
   from hatchet import config
