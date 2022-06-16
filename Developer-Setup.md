@@ -20,37 +20,37 @@ To contribute to HATCHet, we recommend the following steps:
 This list currently includes:
 
     - SAMtools
-      - set `HATCHET_PATHS_SAMTOOLS` to the folder where the `samtools` executable can be found.
+      - set HATCHET_PATHS_SAMTOOLS to the folder where the samtools executable can be found.
 
     - BCFtools
-      - set `HATCHET_PATHS_BCFTOOLS` to the folder where the `bcftools` executable can be found.
+      - set HATCHET_PATHS_BCFTOOLS to the folder where the bcftools executable can be found.
 
     - Tabix
-      - set `HATCHET_PATHS_TABIX` and `HATCHET_PATHS_BGZIP` to the folder where the `tabix`
-        (and `bgzip`) can be found.
+      - set HATCHET_PATHS_TABIX and HATCHET_PATHS_BGZIP to the folder where the tabix
+        (and bgzip) can be found.
 
     - Mosdepth
-      - set `HATCHET_PATHS_MOSDEPTH` to the folder where the `mosdepth` executable can be found.
+      - set HATCHET_PATHS_MOSDEPTH to the folder where the mosdepth executable can be found.
 
     - Picard Tools
-      - set `HATCHET_PATHS_PICARD` to the folder where `picard.jar`
-        (or `picard` if you installed picard tools from `conda`) can be found.
+      - set HATCHET_PATHS_PICARD to the folder where picard.jar
+        (or picard if you installed picard tools from conda) can be found.
 
     - Shapeit 2
-      - set `HATCHET_PATHS_shapeit` to the folder where the `shapeit` executable can be found.
+      - set HATCHET_PATHS_SHAPEIT to the folder where the shapeit executable can be found.
 
     - Phasing reference panel files
         - These files can be found at https://mathgen.stats.ox.ac.uk/impute/1000GP_Phase3.tgz.
-          Set `HATCHET_DOWNLOAD_PANEL_REFPANELDIR` to the folder where you decompress+untar this file.
-          You should see a `1000GP_Phase3.sample` file in this folder.
+          Set HATCHET_DOWNLOAD_PANEL_REFPANELDIR to the folder where you decompress+untar this file.
+          You should see a 1000GP_Phase3.sample file in this folder.
 
     - Reference human genome
         - We recommend the one at http://hgdownload.cse.ucsc.edu/goldenPath/hg19/bigZips/hg19.fa.gz.
-          Set `HATCHET_PATHS_REFERENCE` to the full path of the decompressed `.fa` file.
+          Set HATCHET_PATHS_REFERENCE to the full path of the decompressed .fa file.
 
     - Testing data for HATCHet
         - We provide some testing data for HATCHet at https://zenodo.org/record/4046906.
-          You will want to set `HATCHET_TESTS_BAM_DIRECTORY` to the folder where you extract all those files.
+          You will want to set HATCHET_TESTS_BAM_DIRECTORY to the folder where you extract all those files.
           One possible way to do this is:
 ```
           pip3 install zenodo-get
