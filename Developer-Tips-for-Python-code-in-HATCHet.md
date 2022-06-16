@@ -39,7 +39,7 @@
   #   regardless of how long each worker took to complete the job
   assert results == [43, 44, 45, 47]
 
-  # Any exception thrown in the worker is propagated to the worker.run() call
+  # Any exception thrown in any worker is propagated to the worker.run() call
 
 ```
 
