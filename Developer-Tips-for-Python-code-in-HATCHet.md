@@ -45,3 +45,5 @@
 
 - Do you see that you're writing (or have detected in HATCHet code) the same logic more than once? Consider introducing a new module or function in `hatchet.utils` and re-using it. Use sensible default arguments to lessen code noise!
 
+- No commented-out code please! Commented-out code tends to rot much faster since it goes untouched during testing, results in unused variables and imports, and it's almost always unclear why it even exists. If you wish to point something out in the code or maintain a TODO for your future self, please use Github Issues instead. One easy way to do this is to navigate to the source on Github, click on the `line number -> Reference in new issue..`
+
