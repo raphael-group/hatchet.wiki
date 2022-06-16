@@ -38,3 +38,5 @@
 
 ```
 
+- Do you see that you're writing (or have detected in HATCHet code) the same logic more than once? Consider introducing a new module or function in `hatchet.utils` and re-using it. Use sensible default arguments to lessen code noise!
+
