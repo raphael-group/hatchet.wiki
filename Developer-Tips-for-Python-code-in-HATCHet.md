@@ -13,14 +13,17 @@
 
 - Want to run an external command, or a series of commands, optionally saving stdout/stderr, and check if they ran correctly? See the `hatchet.utils.Supporting.run` function to see if it will work for you.
 
-- Trying to write your own multiprocessing code? This is often done in the `HATCHet` codebase, so we've introduced a submodule that may help. The essential idea is this:
+- Trying to write your own multiprocessing code? This is often done in the `HATCHet` codebase, so we've recently introduced a submodule that may help. The essential idea is this:
 
 ```
   from hatchet.utils.multiprocessing import Worker
 
   class MyWorker(Worker):
     def __init__(self, x):
-      self.x = x  # Save any attributes you wish to maintain internal state, but don't ever modify them in work()!
+      """
+      Save any attributes you wish to maintain internal state,but don't ever modify them in work()!
+      """
+      self.x = x
 
     def work(self, *args):
       # Do any work you wish to do, consulting class attributes if you wish
