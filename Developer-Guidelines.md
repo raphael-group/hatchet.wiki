@@ -26,13 +26,15 @@ This list currently includes:
       - set `HATCHET_PATHS_BCFTOOLS` to the folder where the `bcftools` executable can be found.
 
     - Tabix
-      - set `HATCHET_PATHS_TABIX` and `HATCHET_PATHS_BGZIP` to the folder where the `tabix` (and `bgzip`) can be found.
+      - set `HATCHET_PATHS_TABIX` and `HATCHET_PATHS_BGZIP` to the folder where the `tabix`
+        (and `bgzip`) can be found.
 
     - Mosdepth
       - set `HATCHET_PATHS_MOSDEPTH` to the folder where the `mosdepth` executable can be found.
 
     - Picard Tools
-      - set `HATCHET_PATHS_PICARD` to the folder where `picard.jar` (or `picard` if you installed picard tools from `conda`) can be found.
+      - set `HATCHET_PATHS_PICARD` to the folder where `picard.jar`
+        (or `picard` if you installed picard tools from `conda`) can be found.
 
     - Shapeit 2
       - set `HATCHET_PATHS_shapeit` to the folder where the `shapeit` executable can be found.
