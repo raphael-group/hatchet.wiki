@@ -31,7 +31,7 @@
       return self.x + args[0]
       
 
-  worker = Worker(x=42)
+  worker = MyWorker(x=42)
   work = [1, 2, 3, 5]  # arguments specifying the work that needs to be done
   sorted_return_values = worker.run(work=work, n_instances=8)  # run 8 parallel instances of worker
   assert sorted_return_values == [43, 44, 45, 47]
