@@ -1,0 +1,37 @@
+`HATCHet` has evolved over time, and includes certain patterns that can aid with addition of new features (and refactoring/cleanup of existing HATCHet code). A non-exhaustive list of these recommendations would include:
+
+- Always try to add URLs/"magic constants" and any other tweakable knobs in the `hatchet.ini`, in an existing or new section. If a key is added in a section `[mysection]` as `mykey = 42`, it is then available to the entire `HATCHet` codebase as follows:
+
+```
+  from hatchet import config
+  print(config.mysection.mykey + 1)  # prints 43
+```
+
+  Note that values are automatically cast as `int`, `float` or `str`, as appropriate. A missing value is interpreted as `None`. Further, at runtime, this configuration can be overridden (by the developer or the end-user), by setting `HATCHET_MYSECTION_MYKEY` environment variable.
+
+- Do you wish to check for certain conditions and raise Exceptions if they are not met? Use the `ensure` function in `hatchet.utils.Supporting` if possible.
+
+- Want to run an external command, or a series of commands, optionally saving stdout/stderr, and check if they ran correctly? See the `hatchet.utils.Supporting.run` function to see if it will work for you.
+
+- Trying to write your own multiprocessing code? This is often done in the `HATCHet` codebase, so we've introduced a submodule that may help. The essential idea is this:
+
+```
+  from hatchet.utils.multiprocessing import Worker
+
+  class MyWorker(Worker):
+    def __init__(self, x):
+      self.x = x  # Save any attributes you wish to maintain internal state, but don't ever modify them in work()!
+
+    def work(self, *args):
+      # Do any work you wish to do, consulting class attributes if you wish
+      # return a result
+      return self.x + args[0]
+      
+
+  worker = Worker(x=42)
+  work = [1, 2, 3, 5]  # arguments specifying the work that needs to be done
+  sorted_return_values = worker.run(work=work, n_instances=8)  # run 8 parallel instances of worker
+  assert sorted_return_values == [43, 44, 45, 47]
+
+```
+
