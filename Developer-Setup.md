@@ -15,7 +15,7 @@ To contribute to HATCHet, we recommend the following steps:
           export GRB_LICENSE_FILE=${GUROBI_HOME}/gurobi.lic
 ```
 
-- Install commonly used BioInformatics tools that HATCHet relies on. You will have to set certain environment variables to tell HATCHet where it can find these tools. See https://github.com/raphael-group/hatchet/blob/develop/.github/workflows/main.yml too see how we're doing all this in our CI. Instead of specifying environment variables, you may choose to modify the included `hatchet.ini` (the `paths` section).
+- Install commonly used BioInformatics tools that HATCHet relies on. You will have to set certain environment variables to tell HATCHet where it can find these tools. See https://github.com/raphael-group/hatchet/blob/develop/.github/workflows/main.yml to see how we're doing all this in our CI. Instead of specifying environment variables, you may choose to modify the included `hatchet.ini` (the `paths` section).
 
 This list currently includes:
 
