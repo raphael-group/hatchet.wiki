@@ -7,7 +7,7 @@
   print(config.mysection.mykey + 1)  # prints 43
 ```
 
-  Note that values are automatically cast as `int`, `float` or `str`, as appropriate. A missing value is interpreted as `None`. Further, at runtime, this configuration can be overridden (by the developer or the end-user), by setting `HATCHET_MYSECTION_MYKEY` environment variable.
+  Note that values are automatically cast as `int`, `float` or `str`, as appropriate. A missing value is interpreted as `None`. Looking for a missing key will raise an Exception. Further, at runtime, this configuration can be overridden (by the developer or the end-user), by setting `HATCHET_MYSECTION_MYKEY` environment variable.
 
 - Do you wish to check for certain conditions and raise Exceptions if they are not met? Use the `ensure` function in `hatchet.utils.Supporting` if possible.
 
