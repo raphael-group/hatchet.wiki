@@ -13,7 +13,7 @@
 
 - Want to run an external command, or a series of commands, optionally saving stdout/stderr, and check if they ran correctly? See the `hatchet.utils.Supporting.run` function to see if it will work for you.
 
-- Trying to write your own multiprocessing code? This is often done in the `HATCHet` codebase, so we've recently introduced a submodule that may help. The essential idea is this:
+- Trying to write your own multiprocessing code? Struggling with capturing exceptions thrown in the parallel code? This is often done in the `HATCHet` codebase, so we've recently introduced a submodule that may help. The essential idea is this:
 
 ```
   from hatchet.utils.multiprocessing import Worker
@@ -27,14 +27,19 @@
 
     def work(self, *args):
       # Do any work you wish to do, consulting class attributes if you wish
-      # return a result
+      #   return a result
       return self.x + args[0]
       
 
   worker = MyWorker(x=42)
   work = [1, 2, 3, 5]  # arguments specifying the work that needs to be done
-  sorted_return_values = worker.run(work=work, n_instances=8)  # run 8 parallel instances of worker
-  assert sorted_return_values == [43, 44, 45, 47]
+  # run up to 8 parallel instances of worker; this call waits for all workers to finish.
+  results = worker.run(work=work, n_instances=8)
+  # Results will conform to the same ordering as the input arguments
+  #   regardless of how long each worker took to complete the job
+  assert results == [43, 44, 45, 47]
+
+  # Any exception thrown in the worker is propagated to the worker.run() call
 
 ```
 
