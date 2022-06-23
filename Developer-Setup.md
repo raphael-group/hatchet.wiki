@@ -42,7 +42,8 @@ This list currently includes:
     - Phasing reference panel files
         - These files can be found at https://mathgen.stats.ox.ac.uk/impute/1000GP_Phase3.tgz.
           Set HATCHET_DOWNLOAD_PANEL_REFPANELDIR to the folder where you decompress+untar this file.
-          You should see a 1000GP_Phase3.sample file in this folder.
+          Please note that HATCHet may download additional chain files inside this folder, if needed. So make sure that this is a writable location.
+          You should see a 1000GP_Phase3 folder inside this folder.
 
     - Reference human genome
         - We recommend the one at http://hgdownload.cse.ucsc.edu/goldenPath/hg19/bigZips/hg19.fa.gz.
