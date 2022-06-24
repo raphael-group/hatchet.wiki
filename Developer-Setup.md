@@ -88,6 +88,7 @@ If the `pip install` step fails because of an error in C++ compilation, you may 
          pytest tests
 ```
 If any tests fail, **do not proceed**, but carefully go through the above procedure. Contact us on Github issues if you still can't figure it out.
+**NOTE**: some of the steps in test_steps.py will fail with newer samtools/bcftools versions (e.g., 1.9). Try using version 1.7 of each as used in the GitHub Actions YAML file.
 
 - _Tweak/modify the code, make HATCHet better!_
 
